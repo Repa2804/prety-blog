@@ -21,7 +21,6 @@
 
 ```bash
 git clone 
-cd blog-app
 ```
 
 ### 2. Install Dependencies
